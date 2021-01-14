@@ -1,6 +1,6 @@
 ## What is in Krypton right now?
 
-Krypton already involves quite a few performance improvements. Some of them, like flush consolidation, _can improve your server tick times_ and lead to a smoother experience.
+Krypton already includes quite a few performance improvements. Some of them, like flush consolidation, can improve your server tick times and lead to a smoother experience. Others reduce CPU time or reduce garbage allocation.
 
 The following components are included in Krypton and work on either the client or the server:
 
@@ -12,7 +12,7 @@ The following components are included in Krypton and work on either the client o
   * Java 11+ `Inflater` and `Deflater` APIs (allow the usage of direct buffers to reduce memory usage)
   * Specially hand-rolled implementation of [libdeflate](https://github.com/ebiggers/libdeflate) ported to a Java library, which is usually 2x faster than zlib (only available for Linux x86_64 and Linux aarch64)
 
-The following components are included in Krypton and work on the server only:
+The following components are included in Krypton, but work on the server-side only (this includes the integrated multiplayer server and dedicated servers):
 
 * Introducing optimized encryption that work on the network buffers directly (client support planned, Linux x86_64 and Linux aarch64 only)
 * Flush consolidation for player connections (targeted to places in the server that send the most packets).
@@ -50,7 +50,7 @@ Lithium does include a mixin that would conflict with Krypton, but we explicitly
 
 ## Is Krypton compatible with Bukkit4Fabric/Cardboard?
 
-No, see [CardboardPowered/cardboard#103](https://github.com/CardboardPowered/cardboard/issues/103). But you shouldn't use it. Instead we recommend cutting your losses and using an actual CraftBukkit fork, such as [Tuinity](https://github.com/Spottedleaf/Tuinity).
+No, see [CardboardPowered/cardboard#103](https://github.com/CardboardPowered/cardboard/issues/103). But you shouldn't use it. Instead we recommend cutting your losses and either finding Fabric-based alternatives, or using an actual CraftBukkit fork, such as [Tuinity](https://github.com/Spottedleaf/Tuinity).
 
 ## Is Krypton compatible with `<some other mod not explicitly called out>`?
 
@@ -66,4 +66,4 @@ Without a doubt, Krypton seeks to improve the performance of the Minecraft clien
 
 > Finally, modifications which alter the way in which your Minecraft client interacts with and communicates with our server are also strictly disallowed, even if they otherwise fall into an allowed category. Please ensure that any modifications which are used are strictly client side only, with them not changing or altering the behaviour of the game.
 
-Krypton unquestionably modifies the way the Minecraft client communicates with the server (by replacing parts of the pipeline, for instance), albeit in a wire-compatible fashion. For this reason (and to err on the side of caution), I would judge that Krypton would not be acceptable on Hypixel, even in a fairly liberal reading of the rules.
+Krypton unquestionably modifies the way the Minecraft client communicates with the server (by replacing parts of the pipeline, for instance), albeit in a wire-compatible fashion. For this reason (and to err on the side of caution), it is my belief that Krypton would not be acceptable on Hypixel.
