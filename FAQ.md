@@ -38,6 +38,10 @@ There are several practical reasons for me to focus on Linux first:
   in any reasonably up-to-date form on macOS. In the US, the export of cryptography has some restrictions and I do not
   want to bother with it, so I let the Linux distributions handle this issue for me.
 
+## Does Krypton require any other mods?
+
+No.
+
 ## Is Krypton compatible with the Fabric API?
 
 Yes.
