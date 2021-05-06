@@ -60,6 +60,10 @@ No, see [CardboardPowered/cardboard#103](https://github.com/CardboardPowered/car
 
 Probably. Try it and see. If you find a problem, [we have an issue tracker](https://github.com/astei/krypton/issues).
 
+## Can I use Krypton for speed-running?
+
+Yes!
+
 ## Can I use Krypton on server X?
 
 It depends on the server's rules. **You use Krypton in multi-player at your own risk**. Krypton implements functionality that is wire compatible with vanilla servers and clients, so in terms of compatibility with other servers, Krypton shouldn't break anything. However, the use of Krypton may be prohibited by servers. For instance, take [Hypixel's acceptable mods](https://hypixel.net/threads/guide-allowed-modifications.345453/) list. Hypixel allows "Client Performance Improvement Modifications" which are defined as:
