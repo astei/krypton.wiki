@@ -33,8 +33,8 @@ There are several practical reasons for me to focus on Linux first:
   server. Most Minecraft servers are deployed on Linux servers, be that through a shared host, someone repurposing
   an old computer to run a Minecraft server, or buying a dedicated server. It makes the most sense to invest in Linux
   first.
-* In the case of encryption, the OpenSSL library is used to support direct encryption of packets with memory copies
-  required. While OpenSSL is common on most free and open source *nixes, it is notably absent from Windows and not
+* In the case of encryption, the OpenSSL library is used to support direct encryption of packets without requiring
+  memory copies. While OpenSSL is common on most free and open source *nixes, it is notably absent from Windows and not
   in any reasonably up-to-date form on macOS. In the US, the export of cryptography has some restrictions and I do not
   want to bother with it, so I let the Linux distributions handle this issue for me.
 
