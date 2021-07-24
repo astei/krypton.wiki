@@ -66,7 +66,7 @@ Yes!
 
 ## Can I use Krypton on server X?
 
-It depends on the server's rules. **You use Krypton in multi-player at your own risk**. Krypton implements functionality that is wire compatible with vanilla servers and clients, so in terms of compatibility with other servers, Krypton shouldn't break anything. However, the use of Krypton may be prohibited by servers. For instance, take [Hypixel's acceptable mods](https://hypixel.net/threads/guide-allowed-modifications.345453/) list. Hypixel allows "Client Performance Improvement Modifications" which are defined as:
+It depends on the server's rules. **You use Krypton in multi-player at your own risk**. Krypton implements functionality that is wire compatible with vanilla servers and clients, so in terms of compatibility with other servers, Krypton shouldn't break anything (_exception_: in some configurations, Krypton is incompatible with servers running the LilyPad proxy, see #22 for more details). However, the use of Krypton may be prohibited by servers. For instance, take [Hypixel's acceptable mods](https://hypixel.net/threads/guide-allowed-modifications.345453/) list. Hypixel allows "Client Performance Improvement Modifications" which are defined as:
 
 > Modifications which simply seek to improve the performance of the Minecraft client without making changes to the game itself, such as those which improve the FPS of the Minecraft client.
 
