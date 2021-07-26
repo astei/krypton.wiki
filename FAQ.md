@@ -10,7 +10,7 @@ The following components are included in Krypton and work on either the client o
 * Ability to replace the compression format used by the Minecraft protocol:
   * Normal Java `Inflater` and `Deflater` APIs (same as vanilla)
   * Java 11+ `Inflater` and `Deflater` APIs (allow the usage of direct buffers to reduce memory usage)
-  * Specially hand-rolled implementation of [libdeflate](https://github.com/ebiggers/libdeflate) ported to a Java library, which is usually 2x faster than zlib (only available for Linux x86_64 and Linux aarch64)
+  * JNI implementation that uses [libdeflate](https://github.com/ebiggers/libdeflate), which is usually significantly faster than the JDK/system zlib (only available for Linux x86_64 and Linux aarch64)
 
 The following components are included in Krypton, but work on the server-side only (this includes the integrated multiplayer server and dedicated servers):
 
