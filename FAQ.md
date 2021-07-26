@@ -7,7 +7,7 @@ The following components are included in Krypton and work on either the client o
 * Optimized packet splitting, derived from work done in the Velocity project.
 * Micro-optimizations to reduce garbage produced by the networking stack.
 * Ability to finely control how packets are sent to clients or the server (although this is currently only implemented for server to client communication).
-* Ability to replace the compression format used by the Minecraft protocol:
+* Optimizes packet compression with the following strategies:
   * Normal Java `Inflater` and `Deflater` APIs (same as vanilla)
   * Java 11+ `Inflater` and `Deflater` APIs (allow the usage of direct buffers to reduce memory usage)
   * JNI implementation that uses [libdeflate](https://github.com/ebiggers/libdeflate), which is usually significantly faster than the JDK/system zlib (only available for Linux x86_64 and Linux aarch64)
