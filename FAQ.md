@@ -57,7 +57,7 @@ Lithium does include a mixin that would conflict with Krypton, but we explicitly
 
 Apparently it works, but we _strongly recommend against using it_. The Bukkit/Spigot API was simply not designed to support modding.
 
-We recommend finding Fabric-based alternatives to Bukkit/Spigot plugins or just using [Paper](https://papermc.io) instead.
+We recommend finding Fabric-based alternatives to Bukkit/Spigot plugins or just using [Paper](https://papermc.io) instead. Paper contains most of the optimizations from Krypton, was the origin of the LazyDFU mod, includes a number of optimizations similar to Lithium, and has the extremely fast Starlight lighting engine integrated.
 
 ## Is Krypton compatible with `<some other mod not explicitly called out>`?
 
