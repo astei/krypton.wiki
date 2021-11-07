@@ -55,7 +55,9 @@ Lithium does include a mixin that would conflict with Krypton, but we explicitly
 
 ## Is Krypton compatible with Bukkit4Fabric/Cardboard?
 
-No, see [CardboardPowered/cardboard#103](https://github.com/CardboardPowered/cardboard/issues/103). But you shouldn't use it. Instead we recommend cutting your losses and either finding Fabric-based alternatives, or using an actual CraftBukkit fork, such as [Tuinity](https://github.com/Spottedleaf/Tuinity).
+Apparently it works, but we _strongly recommend against using it_. The Bukkit/Spigot API was simply not designed to support modding.
+
+We recommend finding Fabric-based alternatives to Bukkit/Spigot plugins or just using [Paper](https://papermc.io) instead.
 
 ## Is Krypton compatible with `<some other mod not explicitly called out>`?
 
