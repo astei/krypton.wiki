@@ -59,6 +59,10 @@ Apparently it works, but we _strongly recommend against using it_. The Bukkit/Sp
 
 We recommend finding Fabric-based alternatives to Bukkit/Spigot plugins or just using [Paper](https://papermc.io) instead. Paper contains most of the optimizations from Krypton, was the origin of the LazyDFU mod, includes a number of optimizations similar to Lithium, and has the extremely fast Starlight lighting engine integrated.
 
+## Is Krypton compatible with Immersive Portals?
+
+No, Immersive Portals makes invasive changes in how the server sends chunks to the client, something Krypton optimizes. This is an issue we do not plan to fix, but we may add in a flag to disable this optimization in the future.
+
 ## Is Krypton compatible with `<some other mod not explicitly called out>`?
 
 Probably. Try it and see. If you find a problem, [we have an issue tracker](https://github.com/astei/krypton/issues).
