@@ -61,7 +61,7 @@ We recommend finding Fabric-based alternatives to Bukkit/Spigot plugins or just 
 
 ## Is Krypton compatible with Immersive Portals?
 
-No, Immersive Portals makes invasive changes in how the server sends chunks to the client, something Krypton optimizes. This is an issue we do not plan to fix, but we may add in a flag to disable this optimization in the future.
+Not as of yet, but the incompatibility will be fixed with a future release of Krypton.
 
 ## Is Krypton compatible with `<some other mod not explicitly called out>`?
 
