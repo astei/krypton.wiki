@@ -61,7 +61,7 @@ We recommend finding Fabric-based alternatives to Bukkit/Spigot plugins or just 
 
 ## Is Krypton compatible with Immersive Portals?
 
-Not as of yet, but the incompatibility will be fixed with a future release of Krypton.
+Yes, as of Krypton 0.1.7.
 
 ## Is Krypton compatible with `<some other mod not explicitly called out>`?
 
