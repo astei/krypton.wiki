@@ -12,6 +12,7 @@ The following components are included in Krypton and work on either the client o
   * Java 11+ `Inflater` and `Deflater` APIs (allow the usage of direct buffers to reduce memory usage)
   * JNI implementation that uses [libdeflate](https://github.com/ebiggers/libdeflate), which is usually significantly faster than the JDK/system zlib (only available for Linux x86_64 and Linux aarch64)
 * Optimizations to the Minecraft entity tracker (can help single-player client and server performance with lots of entities in the world)
+* Sends all chunk packets in a spiral pattern
 
 The following components are included in Krypton, but work on the server-side only (this includes the integrated multiplayer server and dedicated servers):
 
